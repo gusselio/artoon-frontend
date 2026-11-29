@@ -1,0 +1,139 @@
+.dashboard-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1fa2ff, #12d8fa);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  padding: 40px 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+.dashboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.dashboard-header h1 span {
+  color: #12d8fa;
+  text-shadow: 0 0 10px rgba(18, 216, 250, 0.5);
+}
+
+.btn-logout {
+  background: rgba(229, 62, 62, 0.1);
+  color: #fc8181;
+  border: 1px solid rgba(252, 129, 129, 0.3);
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+  background: #e53e3e;
+  color: white;
+}
+
+.top-widgets {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.api-widget, .crud-form {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+}
+
+.api-widget {
+  border-color: rgba(18, 216, 250, 0.3);
+  background: rgba(18, 216, 250, 0.05);
+}
+
+.api-widget h3 {
+  color: #12d8fa;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.api-widget p {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.form-input {
+  flex: 1;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: white;
+}
+
+.form-input::placeholder { color: #a0aec0; }
+
+.btn-add {
+  background: #12d8fa;
+  color: #0f2027;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.artoon-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.artoon-table th, .artoon-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.artoon-table th {
+  color: #12d8fa;
+  background: rgba(255, 255, 255, 0.05);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
